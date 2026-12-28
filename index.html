@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kiln & Crumb — calm-luxury batch-drop reservation calendar and baker's percentage studio for independent artisan bakeries and local regulars.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Kiln &amp; Crumb — Batch-Drop Reservation Calendar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23211914'/%3E%3Cpath d='M8 23V15a8 8 0 0 1 16 0v8H8z' fill='none' stroke='%23FAF6EE' stroke-width='2'/%3E%3Cpath d='M12 18c2-2 6-2 8 0' fill='none' stroke='%23E8C5A0' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#view=calendar" class="brand" id="brand-home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 19v-7a7 7 0 0 1 14 0v7"/>
+            <path d="M3 19h18"/>
+            <path d="M9 15c1.6-1.5 4.4-1.5 6 0"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">Kiln &amp; Crumb</span>
+          <span class="brand-sub">Millstone Row · Hearth Calendar</span>
+        </span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Primary workspace views">
+        <button type="button" class="nav-tab is-active" data-nav="calendar" aria-current="page">Batch Calendar</button>
+        <button type="button" class="nav-tab" data-nav="passes">My Passes <span class="tab-count" id="passes-count">0</span></button>
+        <button type="button" class="nav-tab" data-nav="studio">Baker Studio</button>
+      </nav>
+
+      <div class="header-meta">
+        <button type="button" class="icon-btn" id="btn-shortcuts" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</button>
+        <button type="button" class="btn btn-dark btn-sm" id="btn-quick-reserve">Reserve a Loaf</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-container" tabindex="-1">
+    <noscript>
+      <div class="empty-state">
+        <h3>JavaScript required</h3>
+        <p>Kiln &amp; Crumb runs its live oven inventory and reservation calendar locally in your browser.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <span>Kiln &amp; Crumb · Small-batch reservation calendar · Zero trackers, offline-ready local storage</span>
+    <span><button type="button" id="btn-reset-demo" style="text-decoration:underline;cursor:pointer;">Reset demo schedule</button></span>
+  </footer>
+
+  <div id="overlay-root" aria-live="polite"></div>
+  <div id="toast-root" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
